@@ -84,6 +84,8 @@ function showCallError() {
   callError.hidden = false;
   document.getElementById("directLink").href =
     "https://" + JITSI_DOMAIN + "/" + encodeURIComponent(currentRoom || "");
+  document.getElementById("directLink").textContent =
+    "Open meeting on " + JITSI_DOMAIN;
 }
 
 async function startCall(room) {
@@ -126,7 +128,9 @@ async function startCall(room) {
     }
   });
   api.addEventListener("videoConferenceLeft", () => leaveCall());
-  api.addEventListener("errorOccurred", () => showCallError());
+  // Note: do not treat errorOccurred as fatal — this Jitsi build fires it for
+  // recoverable media issues (e.g. camera denied), which its prejoin handles.
+  // The error panel only shows if the iframe script itself failed to load.
 }
 
 function leaveCall() {

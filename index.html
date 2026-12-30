@@ -43,7 +43,7 @@
         <button class="btn" type="submit">Join</button>
       </form>
       <p id="joinError" class="error" role="alert" hidden></p>
-      <p class="hint">Treat the room code like a password — anyone with the link can join, and calls run on Jitsi's free servers.</p>
+      <p class="hint">Treat the room code like a password — anyone with the link can join. Calls run on a self-hosted Jitsi server.</p>
     </section>
 
     <section class="features" aria-label="Highlights">
@@ -65,14 +65,14 @@
     <div id="meet"></div>
     <div id="callError" class="call-error card" hidden>
       <h2>Couldn't load the meeting</h2>
-      <p>Your network may be blocking <code>meet.jit.si</code>, or Jitsi's free servers are busy. Try again, or open the room directly:</p>
-      <p><a id="directLink" href="#" target="_blank" rel="noopener">Open on meet.jit.si</a></p>
+      <p>The meeting server didn't respond — the host laptop or its tunnel may be off. Try again, or open the room directly on the server:</p>
+      <p><a id="directLink" href="#" target="_blank" rel="noopener">Open meeting on the server</a></p>
       <button id="retryBtn" class="btn primary" type="button">Try again</button>
     </div>
   </main>
 
   <footer class="foot">
-    <span>OSSMeet is a static frontend for <a href="https://jitsi.org" target="_blank" rel="noopener">Jitsi Meet</a> (Apache-2.0). Media runs on Jitsi's public servers.</span>
+    <span>OSSMeet is a static frontend for <a href="https://jitsi.org" target="_blank" rel="noopener">Jitsi Meet</a> (Apache-2.0), self-hosted on the organizer's laptop via a Cloudflare Tunnel. The laptop must be on for calls to work.</span>
   </footer>
 
   <script src="app.js"></script>
