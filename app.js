@@ -1,6 +1,6 @@
 "use strict";
 
-const JITSI_DOMAIN = "meet.jit.si";
+const JITSI_DOMAIN = "appointments-basic-catalogue-semester.trycloudflare.com";
 const JITSI_API_URL = "https://" + JITSI_DOMAIN + "/external_api.js";
 
 const homeView = document.getElementById("homeView");
